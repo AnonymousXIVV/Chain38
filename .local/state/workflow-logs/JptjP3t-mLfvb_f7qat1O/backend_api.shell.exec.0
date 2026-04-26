@@ -1,0 +1,55 @@
+Applied migrations: (none)
+Current schema version: 3
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+[Sun Apr 26 05:37:16 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39004 Accepted
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39004 [200]: POST /api/client/login
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39004 Closing
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39012 Accepted
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39012 [401]: POST /api/client/cards/CARD0000000000000000ALICE/freeze
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39012 Closing
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39022 Accepted
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39022 [401]: POST /api/client/cards/CARD0000000000000000ALICE/block
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39022 Closing
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39028 Accepted
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39028 [200]: POST /api/client/cards/CARD0000000000000000ALICE/freeze
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39028 Closing
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39044 Accepted
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39044 [200]: POST /api/client/cards/CARD0000000000000000ALICE/freeze
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39044 Closing
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39050 Accepted
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39050 [200]: POST /api/client/cards/CARD0000000000000000ALICE/block
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39050 Closing
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39060 Accepted
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39060 [409]: POST /api/client/cards/CARD0000000000000000ALICE/freeze
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39060 Closing
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39062 Accepted
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39062 [200]: POST /api/client/cards/CARD0000000000000000ALICE/block
+[Sun Apr 26 05:37:39 2026] 127.0.0.1:39062 Closing
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39072 Accepted
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39072 [200]: POST /api/client/cards/CARD0000000000000000ALICE/block
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39072 Closing
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39088 Accepted
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39088 [200]: POST /api/client/cards/CARD0000000000000000ALICE/block
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39088 Closing
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39100 Accepted
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39100 [404]: POST /api/client/cards/CARD0000000000000000TESTU/freeze
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39100 Closing
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39104 Accepted
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39104 [404]: POST /api/client/cards/CARD0000000000000000TESTU/block
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39104 Closing
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39120 Accepted
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39120 [404]: POST /api/client/cards/DEFINITELYNOTACARDID999/freeze
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39120 Closing
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39126 Accepted
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39126 [404]: POST /api/client/cards/foo%2Fbar/freeze
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39126 Closing
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39138 Accepted
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39138 [404]: POST /api/client/cards//freeze
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39138 Closing
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39152 Accepted
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39152 [200]: POST /api/client/cards/CARD0000000000000000ALICE/freeze
+[Sun Apr 26 05:37:40 2026] 127.0.0.1:39152 Closing
